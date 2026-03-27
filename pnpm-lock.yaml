@@ -53,8 +53,8 @@ importers:
         specifier: link:drizzle-orm/libsql/migrator
         version: link:drizzle-orm/libsql/migrator
       nodemailer:
-        specifier: ^7.0.10
-        version: 7.0.10
+        specifier: ^8.0.4
+        version: 8.0.4
       zod:
         specifier: ^4.1.12
         version: 4.1.12
@@ -2633,6 +2633,7 @@ packages:
   next@16.0.1:
     resolution: {integrity: sha512-e9RLSssZwd35p7/vOa+hoDFggUZIUbZhIUSLZuETCwrCVvxOs87NamoUzT+vbcNAL8Ld9GobBnWOA6SbV/arOw==}
     engines: {node: '>=20.9.0'}
+    deprecated: This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/CVE-2025-66478 for more details.
     hasBin: true
     peerDependencies:
       '@opentelemetry/api': ^1.1.0
@@ -2665,6 +2666,10 @@ packages:
 
   nodemailer@7.0.10:
     resolution: {integrity: sha512-Us/Se1WtT0ylXgNFfyFSx4LElllVLJXQjWi2Xz17xWw7amDKO2MLtFnVp1WACy7GkVGs+oBlRopVNUzlrGSw1w==}
+    engines: {node: '>=6.0.0'}
+
+  nodemailer@8.0.4:
+    resolution: {integrity: sha512-k+jf6N8PfQJ0Fe8ZhJlgqU5qJU44Lpvp2yvidH3vp1lPnVQMgi4yEEMPXg5eJS1gFIJTVq1NHBk7Ia9ARdSBdQ==}
     engines: {node: '>=6.0.0'}
 
   object-assign@4.1.1:
@@ -6007,6 +6012,8 @@ snapshots:
   node-releases@2.0.27: {}
 
   nodemailer@7.0.10: {}
+
+  nodemailer@8.0.4: {}
 
   object-assign@4.1.1: {}
 

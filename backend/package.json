@@ -35,7 +35,7 @@
     "jsonwebtoken": "^9.0.2",
     "mailparser": "^3.9.0",
     "migrator": "link:drizzle-orm/libsql/migrator",
-    "nodemailer": "^7.0.10",
+    "nodemailer": "^8.0.4",
     "zod": "^4.1.12"
   },
   "devDependencies": {
